@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090f2b">
+<title>NEXORA | همراه هوشمند دانش‌آموز</title>
+<style>
+:root{--bg:#070b20;--panel:#101936;--panel2:#151f43;--line:#25345f;--blue:#4b8cff;--cyan:#39d8ff;--text:#f4f7ff;--muted:#a9b5d5;--green:#4de0b0;--red:#ff718b}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 85% 0%,#17265a 0,transparent 38%),var(--bg);color:var(--text);font-family:Tahoma,Arial,sans-serif;min-height:100vh}
+header{padding:24px 18px 16px;max-width:1000px;margin:auto;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.brand{font-size:27px;font-weight:900;letter-spacing:2px;color:#fff}.brand span{color:var(--cyan)}.tag{font-size:11px;color:var(--muted);margin-top:5px}
+.pill{border:1px solid #31518c;background:#142653;color:#a9d8ff;border-radius:30px;padding:8px 12px;font-size:12px}
+main{max-width:1000px;margin:auto;padding:0 16px 40px}.hero{background:linear-gradient(120deg,#16285a,#101936 65%,#102d50);border:1px solid #2b4784;border-radius:24px;padding:22px;display:flex;align-items:center;justify-content:space-between;gap:18px;box-shadow:0 14px 40px #0005}
+.hero h1{font-size:24px;margin:0 0 8px}.hero p{color:#c0cbea;margin:0;line-height:1.9;font-size:13px}.orb{width:82px;height:82px;flex:none;border-radius:25px;background:linear-gradient(145deg,#53dfff,#4778ff);display:grid;place-items:center;font-size:32px;box-shadow:0 0 35px #39baff55}
+nav{display:flex;gap:8px;overflow:auto;padding:18px 0 12px;scrollbar-width:none}nav button{white-space:nowrap;border:1px solid var(--line);background:#101936;color:var(--muted);border-radius:13px;padding:11px 15px;font:inherit;font-size:13px;cursor:pointer}nav button.active{background:#1b3d79;border-color:#4b8cff;color:white}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.card{background:linear-gradient(160deg,#121d3c,#0d1530);border:1px solid var(--line);border-radius:19px;padding:17px;min-width:0}.card h2{font-size:16px;margin:0 0 14px}.muted{color:var(--muted);font-size:12px;line-height:1.8}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}.stat{background:#0b1430;border:1px solid #263960;border-radius:15px;padding:13px}.stat b{font-size:22px;display:block;color:var(--cyan)}.stat span{font-size:11px;color:var(--muted)}
+input,select,textarea{width:100%;background:#080f27;border:1px solid #2a3c68;color:white;border-radius:11px;padding:12px;font:inherit;font-size:13px;outline:none;margin:5px 0 9px}input:focus,select:focus,textarea:focus{border-color:var(--cyan)}button.primary{background:linear-gradient(110deg,#397aff,#22bce7);border:0;color:white;border-radius:11px;padding:11px 15px;font:inherit;font-size:13px;cursor:pointer;font-weight:bold}button.ghost{background:#17264c;border:1px solid #314777;color:#dce8ff;border-radius:10px;padding:8px 11px;font:inherit;font-size:12px;cursor:pointer}.formrow{display:grid;grid-template-columns:1fr 1fr;gap:8px}.item{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:11px 0;border-bottom:1px solid #223154}.item:last-child{border:0}.item strong{font-size:13px}.item small{display:block;color:var(--muted);font-size:11px;margin-top:5px}.done{opacity:.55;text-decoration:line-through}.empty{color:var(--muted);font-size:12px;padding:12px 0}.section{display:none}.section.active{display:block}.wide{grid-column:1/-1}.table{width:100%;border-collapse:collapse;font-size:12px}.table th,.table td{padding:10px 6px;border-bottom:1px solid #263557;text-align:center}.table th{color:#8edfff}.about{text-align:center;padding:25px 18px}.avatar{width:76px;height:76px;border-radius:24px;margin:0 auto 13px;background:linear-gradient(140deg,#45dfff,#456bff);display:grid;place-items:center;font-size:29px;font-weight:bold}.foot{text-align:center;color:#7181a9;font-size:11px;padding:24px 0 4px}
+@media(max-width:650px){header{padding-top:18px}.hero h1{font-size:20px}.grid{grid-template-columns:1fr}.stats{gap:7px}.stat{padding:10px}.stat b{font-size:19px}.orb{width:65px;height:65px}}
+</style></head>
+<body>
+<header><div><div class="brand">NEX<span>ORA</span></div><div class="tag">دستیار هوشمند زندگی دانش‌آموزی</div></div><div class="pill">نسخه ۱.۰ · آفلاین</div></header>
+<main>
+<section class="hero"><div><h1>برنامه‌ات رو بساز، به هدفت برس! ✨</h1><p>تکالیف، امتحان‌ها و برنامه هفتگی‌ات را یک‌جا مدیریت کن.<br>همه‌چیز ساده، مرتب و همیشه در دسترس.</p></div><div class="orb">✦</div></section>
+<nav>
+<button class="active" data-tab="home">خانه</button><button data-tab="tasks">تکالیف</button><button data-tab="exams">امتحانات</button><button data-tab="schedule">برنامه هفتگی</button><button data-tab="planner">برنامه‌ریز همه‌کاره</button><button data-tab="fun">بازی و سرگرمی</button><button data-tab="gpa">محاسبه معدل</button><button data-tab="about">درباره سازنده</button>
+</nav>
+<section id="home" class="section active">
+<div class="stats"><div class="stat"><b id="taskCount">۰</b><span>تکلیف باقی‌مانده</span></div><div class="stat"><b id="examCount">۰</b><span>امتحان ثبت‌شده</span></div><div class="stat"><b id="doneCount">۰</b><span>تکمیل‌شده</span></div></div>
+<div class="grid"><div class="card"><h2>📌 کارهای پیش رو</h2><div id="homeTasks" class="empty">هنوز تکلیفی ثبت نکردی.</div></div><div class="card"><h2>🗓️ امتحان‌های نزدیک</h2><div id="homeExams" class="empty">امتحانی ثبت نشده است.</div></div></div>
+</section>
+<section id="tasks" class="section"><div class="grid"><div class="card"><h2>➕ افزودن تکلیف</h2><label class="muted">عنوان تکلیف</label><input id="taskTitle" placeholder="مثلاً حل تمرین ریاضی"><div class="formrow"><div><label class="muted">درس</label><input id="taskSubject" placeholder="ریاضی"></div><div><label class="muted">مهلت انجام</label><input id="taskDate" type="date"></div></div><button class="primary" onclick="addTask()">ثبت تکلیف</button></div><div class="card"><h2>📚 فهرست تکالیف</h2><div id="taskList" class="empty">هنوز موردی ثبت نشده.</div></div></div></section>
+<section id="exams" class="section"><div class="grid"><div class="card"><h2>➕ افزودن امتحان</h2><label class="muted">نام درس</label><input id="examSubject" placeholder="علوم"><label class="muted">تاریخ امتحان</label><input id="examDate" type="date"><button class="primary" onclick="addExam()">ثبت امتحان</button></div><div class="card"><h2>📝 برنامه امتحانات</h2><div id="examList" class="empty">هنوز امتحانی ثبت نشده.</div></div></div></section>
+<section id="schedule" class="section"><div class="card"><h2>🗓️ برنامه هفتگی من</h2><p class="muted">برای هر روز، برنامه یا کلاس‌هایت را یادداشت کن.</p><div class="formrow"><select id="day"><option>شنبه</option><option>یکشنبه</option><option>دوشنبه</option><option>سه‌شنبه</option><option>چهارشنبه</option><option>پنجشنبه</option><option>جمعه</option></select><input id="scheduleText" placeholder="مثلاً ۸ تا ۹ ریاضی"></div><button class="primary" onclick="addSchedule()">افزودن به برنامه</button><div id="scheduleList" style="margin-top:14px"></div></div></section>
+
+<section id="planner" class="section"><div class="grid">
+<div class="card"><h2>🗓️ برنامه‌ریز همه‌کاره</h2><p class="muted">هر کاری که می‌خواهی برای روزهای هفته برنامه‌ریزی کن؛ درس، ورزش، تفریح، کارهای شخصی یا هر چیز دیگر.</p>
+<label class="muted">عنوان برنامه</label><input id="planTitle" placeholder="مثلاً تمرین تکواندو، مطالعه، خرید، دیدار دوستان">
+<div class="formrow"><div><label class="muted">روز</label><select id="planDay"><option>شنبه</option><option>یکشنبه</option><option>دوشنبه</option><option>سه‌شنبه</option><option>چهارشنبه</option><option>پنجشنبه</option><option>جمعه</option></select></div><div><label class="muted">ساعت</label><input id="planTime" type="time"></div></div>
+<label class="muted">دسته‌بندی</label><select id="planCategory"><option>شخصی</option><option>ورزش</option><option>تفریح</option><option>خانواده و دوستان</option><option>کارهای روزمره</option><option>درس و مدرسه</option><option>سایر</option></select>
+<button class="primary" onclick="addPlan()">ثبت در برنامه</button><p class="muted" style="margin-top:12px">🔔 برای دریافت اعلان، یک‌بار اجازه اعلان‌ها را فعال کن:</p><button class="ghost" onclick="enableNotifications()">فعال‌سازی اعلان‌ها</button><div id="notifyStatus" class="muted" style="margin-top:8px">وضعیت اعلان‌ها بررسی نشده است.</div></div>
+<div class="card"><h2>📋 برنامه‌های من</h2><div id="planList" class="empty">هنوز برنامه‌ای ثبت نکردی.</div></div>
+</div></section>
+<section id="fun" class="section"><div class="grid">
+<div class="card"><h2>🎮 سرگرمی‌های من</h2><p class="muted">بازی‌ها و سرگرمی‌هایی که دوست داری را اینجا ثبت کن تا فهرست شخصی خودت را داشته باشی.</p>
+<label class="muted">نام بازی یا سرگرمی</label><input id="funTitle" placeholder="مثلاً فوتبال، شطرنج، نقاشی، بازی گروهی">
+<div class="formrow"><div><label class="muted">نوع</label><select id="funType"><option>بازی موبایلی</option><option>بازی رومیزی</option><option>ورزش و تحرک</option><option>سرگرمی خلاقانه</option><option>سرگرمی گروهی</option><option>تماشای فیلم و کارتون</option><option>سایر</option></select></div><div><label class="muted">امتیاز من</label><select id="funRating"><option value="۵">۵ از ۵</option><option value="۴">۴ از ۵</option><option value="۳">۳ از ۵</option><option value="۲">۲ از ۵</option><option value="۱">۱ از ۵</option></select></div></div>
+<button class="primary" onclick="addFun()">افزودن سرگرمی</button></div>
+<div class="card"><h2>⭐ فهرست سرگرمی‌ها</h2><div id="funList" class="empty">هنوز سرگرمی‌ای اضافه نکردی.</div></div>
+<div class="card wide"><h2>💡 پیشنهادهای سرگرمی</h2><div class="grid">
+<div class="stat"><b>♟️</b><span>شطرنج یا بازی فکری</span></div><div class="stat"><b>⚽</b><span>فوتبال یا تمرین مهارت</span></div><div class="stat"><b>🎨</b><span>نقاشی و طراحی</span></div><div class="stat"><b>🧩</b><span>معما و پازل</span></div><div class="stat"><b>🎬</b><span>فیلم و کارتون</span></div><div class="stat"><b>🎲</b><span>بازی گروهی با دوستان</span></div>
+</div></div>
+</div></section>
+
+<section id="gpa" class="section"><div class="grid"><div class="card"><h2>🧮 محاسبه معدل</h2><p class="muted">نام درس و نمره را وارد کن. معدل ساده نمره‌های ثبت‌شده محاسبه می‌شود.</p><input id="gradeName" placeholder="نام درس"><input id="gradeValue" type="number" min="0" max="20" step=".25" placeholder="نمره از ۲۰"><button class="primary" onclick="addGrade()">ثبت نمره</button><div id="gradeList" style="margin-top:12px"></div></div><div class="card"><h2>نتیجه معدل</h2><div style="font-size:42px;font-weight:bold;color:var(--cyan);margin:18px 0" id="average">۰٫۰۰</div><p class="muted">میانگین نمره‌های واردشده</p></div></div></section>
+<section id="about" class="section"><div class="card about"><div class="avatar">س</div><h2 style="font-size:22px;margin-bottom:5px">سجاد</h2><div class="pill">سازنده NEXORA</div><p class="muted" style="max-width:520px;margin:18px auto">نکسورا با ایده و مدیریت سجاد طراحی شده است؛ با هدف ساخت تجربه‌ای ساده، جذاب و کاربردی برای دانش‌آموزان. سجاد به فناوری، برنامه‌نویسی و خلق ایده‌های جدید علاقه‌مند است و تلاش می‌کند با این پروژه، ابزار مفیدی برای دیگران بسازد.</p><strong style="color:var(--cyan)">NEXORA؛ ایده‌ای از سجاد، برای آینده‌ای بهتر.</strong></div></section>
+<div class="foot">NEXORA · ساخته‌شده با ایده‌ای از سجاد</div>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const load=k=>JSON.parse(localStorage.getItem('nx_'+k)||'[]');
+const save=(k,v)=>{localStorage.setItem('nx_'+k,JSON.stringify(v));render()};
+let tasks=load('tasks'), exams=load('exams'), schedules=load('schedules'), grades=load('grades'), plans=load('plans'), fun=load('fun');
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{document.querySelectorAll('nav button').forEach(x=>x.classList.remove('active'));document.querySelectorAll('.section').forEach(x=>x.classList.remove('active'));b.classList.add('active');$(b.dataset.tab).classList.add('active')});
+function fa(n){return String(n).replace(/\d/g,d=>'۰۱۲۳۴۵۶۷۸۹'[d])}
+function addTask(){let t=$('taskTitle').value.trim();if(!t)return alert('عنوان تکلیف را وارد کن.');tasks.push({t,s:$('taskSubject').value,d:$('taskDate').value,done:false});$('taskTitle').value='';save('tasks',tasks)}
+function addExam(){let s=$('examSubject').value.trim(),d=$('examDate').value;if(!s||!d)return alert('نام درس و تاریخ را وارد کن.');exams.push({s,d});$('examSubject').value='';save('exams',exams)}
+function addSchedule(){let d=$('day').value,t=$('scheduleText').value.trim();if(!t)return alert('برنامه را بنویس.');schedules.push({d,t});$('scheduleText').value='';save('schedules',schedules)}
+function addPlan(){let t=$('planTitle').value.trim();if(!t)return alert('عنوان برنامه را وارد کن.');plans.push({t,d:$('planDay').value,time:$('planTime').value,c:$('planCategory').value});$('planTitle').value='';$('planTime').value='';save('plans',plans)}
+function addFun(){let t=$('funTitle').value.trim();if(!t)return alert('نام بازی یا سرگرمی را وارد کن.');fun.push({t,type:$('funType').value,r:$('funRating').value});$('funTitle').value='';save('fun',fun)}
+function addGrade(){let n=$('gradeName').value.trim(),v=Number($('gradeValue').value);if(!n||$('gradeValue').value===''||v<0||v>20)return alert('نام درس و نمره‌ای بین صفر تا ۲۰ وارد کن.');grades.push({n,v});$('gradeName').value='';$('gradeValue').value='';save('grades',grades)}
+function del(k,i){if(k==='tasks')tasks.splice(i,1);if(k==='exams')exams.splice(i,1);if(k==='schedules')schedules.splice(i,1);if(k==='grades')grades.splice(i,1);if(k==='plans')plans.splice(i,1);if(k==='fun')fun.splice(i,1);save(k,eval(k))}
+function toggleTask(i){tasks[i].done=!tasks[i].done;save('tasks',tasks)}
+function row(title,sub,button){return `<div class="item"><div><strong>${esc(title)}</strong><small>${esc(sub||'')}</small></div>${button||''}</div>`}
+function esc(s){return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+
+let reminderTimers=[];
+function enableNotifications(){
+ if(!('Notification' in window)){ $('notifyStatus').textContent='این مرورگر از اعلان‌ها پشتیبانی نمی‌کند.'; return; }
+ Notification.requestPermission().then(p=>{
+  $('notifyStatus').textContent=p==='granted'?'اعلان‌ها فعال شدند. برنامه را باز نگه دار تا یادآورها اجرا شوند.': 'اجازه اعلان داده نشد؛ تنظیمات مرورگر را بررسی کن.';
+  scheduleReminders();
+ });
+}
+function toggleReminder(i){plans[i].remind=plans[i].remind===false?true:false;save('plans',plans)}
+const dayIndex={'یکشنبه':0,'دوشنبه':1,'سه‌شنبه':2,'چهارشنبه':3,'پنجشنبه':4,'جمعه':5,'شنبه':6};
+function scheduleReminders(){
+ reminderTimers.forEach(clearTimeout);reminderTimers=[];
+ if(!('Notification' in window)||Notification.permission!=='granted')return;
+ const now=new Date();
+ plans.forEach(p=>{
+  if(p.remind===false||!p.time)return;
+  const [hh,mm]=p.time.split(':').map(Number);
+  const targetDay=dayIndex[p.d];
+  if(targetDay===undefined)return;
+  const next=new Date(now);next.setHours(hh,mm,0,0);
+  let diff=(targetDay-next.getDay()+7)%7;
+  if(diff===0&&next<=now)diff=7;
+  next.setDate(next.getDate()+diff);
+  const delay=next-now;
+  // Browser timers are capped; weekly reminders are recalculated whenever the app is opened.
+  if(delay>=0&&delay<2147480000){
+   const timer=setTimeout(()=>{
+    try{new Notification('یادآور NEXORA',{body:`وقت ${p.t} است · ${p.c}`,tag:'nexora-'+p.t});}
+    catch(e){console.warn(e)}
+    scheduleReminders();
+   },delay);
+   reminderTimers.push(timer);
+  }
+ });
+}
+function render(){
+$('taskCount').textContent=fa(tasks.filter(x=>!x.done).length);$('doneCount').textContent=fa(tasks.filter(x=>x.done).length);$('examCount').textContent=fa(exams.length);
+$('taskList').innerHTML=tasks.length?tasks.map((x,i)=>row(`<span class="${x.done?'done':''}">${x.t}</span>`,`${x.s||'بدون درس'} · ${x.d||'بدون مهلت'}`,`<span><button class="ghost" onclick="toggleTask(${i})">${x.done?'↩':'✓'}</button> <button class="ghost" onclick="del('tasks',${i})">×</button></span>`)).join(''):'<div class="empty">هنوز موردی ثبت نشده.</div>';
+$('examList').innerHTML=exams.length?exams.map((x,i)=>row(x.s,x.d,`<button class="ghost" onclick="del('exams',${i})">×</button>`)).join(''):'<div class="empty">هنوز امتحانی ثبت نشده.</div>';
+$('homeTasks').innerHTML=tasks.filter(x=>!x.done).slice(0,4).map(x=>row(x.t,x.d||x.s)).join('')||'<div class="empty">همه کارها انجام شده یا تکلیفی ثبت نکردی.</div>';
+$('homeExams').innerHTML=exams.slice().sort((a,b)=>a.d.localeCompare(b.d)).slice(0,4).map(x=>row(x.s,x.d)).join('')||'<div class="empty">امتحانی ثبت نشده است.</div>';
+$('scheduleList').innerHTML=schedules.map((x,i)=>row(x.d,x.t,`<button class="ghost" onclick="del('schedules',${i})">×</button>`)).join('')||'<div class="empty">برنامه‌ای ثبت نشده.</div>';
+$('gradeList').innerHTML=grades.map((x,i)=>row(x.n,`نمره: ${fa(x.v)}`,`<button class="ghost" onclick="del('grades',${i})">×</button>`)).join('')||'<div class="empty">هنوز نمره‌ای ثبت نکردی.</div>';
+$('planList').innerHTML=plans.length?plans.map((x,i)=>row(x.t,`${x.d} · ${x.time||'بدون ساعت'} · ${x.c} · ${x.remind===false?'یادآور خاموش':'یادآور روشن'}`,`<span><button class="ghost" onclick="toggleReminder(${i})">${x.remind===false?'🔕':'🔔'}</button> <button class="ghost" onclick="del('plans',${i})">×</button></span>`)).join(''):'<div class="empty">هنوز برنامه‌ای ثبت نکردی.</div>';
+$('funList').innerHTML=fun.length?fun.map((x,i)=>row(x.t,`${x.type} · امتیاز ${x.r} از ۵`,`<button class="ghost" onclick="del('fun',${i})">×</button>`)).join(''):'<div class="empty">هنوز سرگرمی‌ای اضافه نکردی.</div>';
+$('average').textContent=grades.length?(grades.reduce((a,x)=>a+x.v,0)/grades.length).toFixed(2).replace('.', '٫'):'۰٫۰۰';
+}
+render();
+if('Notification' in window){$('notifyStatus').textContent=Notification.permission==='granted'?'اعلان‌ها فعال هستند.':'برای دریافت یادآور، اعلان‌ها را فعال کن.';}
+scheduleReminders();
+</script></body></html>
